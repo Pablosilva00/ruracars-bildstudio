@@ -1,35 +1,227 @@
 {
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_0.webp": {
-  "etag": "\"1310c-6618890bb65c9\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:11 GMT"
+  "etag": "\"1310c-6619ce21edf27\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_1.webp": {
-  "etag": "\"c4da-6618890c1c526\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"c4da-6619ce21f310e\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_2.webp": {
-  "etag": "\"16d40-6618890c99c68\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"16d40-6619ce21f86d4\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_3.webp": {
-  "etag": "\"18830-6618890c9ee7e\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"18830-6619ce220006e\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_4.webp": {
-  "etag": "\"d316-6618890ca57eb\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"d316-6619ce220556c\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_5.webp": {
-  "etag": "\"10f30-6618890caa9d0\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"10f30-6619ce220af66\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_6.webp": {
-  "etag": "\"1cdae-6618890cb076b\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"1cdae-6619ce2210de6\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
  },
  "https://ruracars.de/assets/jaguar-xf-xf-25d-awd-sportbrake-aut-r-sport/image_7.webp": {
-  "etag": "\"c0b4-6618890cb51a1\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:12 GMT"
+  "etag": "\"c0b4-6619ce2215f99\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:36 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_0.webp": {
+  "etag": "\"1aea0-6619ce22ac562\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_1.webp": {
+  "etag": "\"15872-6619ce22b1f08\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_2.webp": {
+  "etag": "\"1c6de-6619ce22b7d86\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_3.webp": {
+  "etag": "\"263e8-6619ce22bd6d1\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_4.webp": {
+  "etag": "\"1fc20-6619ce22c2d11\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_5.webp": {
+  "etag": "\"26a46-6619ce22cb922\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_6.webp": {
+  "etag": "\"1ef32-6619ce22d0f84\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_7.webp": {
+  "etag": "\"1c7c8-6619ce22d8857\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:37 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_0.webp": {
+  "etag": "\"18f4a-6619ce235c96b\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_1.webp": {
+  "etag": "\"16814-6619ce2362765\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_2.webp": {
+  "etag": "\"19b78-6619ce2367d7b\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_3.webp": {
+  "etag": "\"1b424-6619ce236e698\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_4.webp": {
+  "etag": "\"17c02-6619ce2375062\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_5.webp": {
+  "etag": "\"16674-6619ce2379e16\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_6.webp": {
+  "etag": "\"16698-6619ce237fbd0\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_7.webp": {
+  "etag": "\"1bd64-6619ce2385e3a\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_0.webp": {
+  "etag": "\"13818-6619ce23e492c\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_1.webp": {
+  "etag": "\"f27e-6619ce23e93e0\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_2.webp": {
+  "etag": "\"13e94-6619ce23f0cca\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_3.webp": {
+  "etag": "\"13d3e-6619ce23f8551\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_4.webp": {
+  "etag": "\"eb16-6619ce23fd807\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_5.webp": {
+  "etag": "\"c796-6619ce2402dfb\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_6.webp": {
+  "etag": "\"11d68-6619ce2407bef\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_7.webp": {
+  "etag": "\"1499a-6619ce240d1ce\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:38 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_0.webp": {
+  "etag": "\"1847e-6619ce248e3c6\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_1.webp": {
+  "etag": "\"1f244-6619ce24949b6\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_2.webp": {
+  "etag": "\"1f8e8-6619ce249da3a\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_3.webp": {
+  "etag": "\"1b3aa-6619ce24a3fea\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_4.webp": {
+  "etag": "\"18eac-6619ce24aad16\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_5.webp": {
+  "etag": "\"1072c-6619ce24b4580\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_6.webp": {
+  "etag": "\"1e7de-6619ce24ba75d\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_7.webp": {
+  "etag": "\"1fc6e-6619ce24c08e6\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:39 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_0.webp": {
+  "etag": "\"16c6a-6619ce251b5f3\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_1.webp": {
+  "etag": "\"135ea-6619ce2520b69\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_2.webp": {
+  "etag": "\"18496-6619ce2529fd4\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_3.webp": {
+  "etag": "\"17b34-6619ce253114d\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_4.webp": {
+  "etag": "\"14a3a-6619ce253a193\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_5.webp": {
+  "etag": "\"1889e-6619ce2541778\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_6.webp": {
+  "etag": "\"13d2c-6619ce2547527\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_7.webp": {
+  "etag": "\"1b3ca-6619ce254ea7e\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:40 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_0.webp": {
+  "etag": "\"16194-6619ce262ad46\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:41 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_1.webp": {
+  "etag": "\"f35c-6619ce2630ed8\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:41 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_2.webp": {
+  "etag": "\"1b176-6619ce263706e\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:41 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_3.webp": {
+  "etag": "\"1d1ce-6619ce263fd5e\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:41 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_4.webp": {
+  "etag": "\"f08a-6619ce26911bf\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:41 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_5.webp": {
+  "etag": "\"15828-6619ce2782ce5\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:42 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_6.webp": {
+  "etag": "\"1fb68-6619ce2789e6f\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:42 GMT"
+ },
+ "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_7.webp": {
+  "etag": "\"1c7ec-6619ce2791f18\"",
+  "lastModified": "Wed, 02 Dec 2026 01:51:42 GMT"
  },
  "https://ruracars.de/assets/volkswagen-caddy-caddy-15-tsi-bmt-5-si-life/image_0.webp": {
   "etag": "\"1451e-6618890e15687\"",
@@ -62,198 +254,6 @@
  "https://ruracars.de/assets/volkswagen-caddy-caddy-15-tsi-bmt-5-si-life/image_7.webp": {
   "etag": "\"20626-6618890e3de5e\"",
   "lastModified": "Tue, 01 Dec 2026 01:37:14 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_0.webp": {
-  "etag": "\"1aea0-6618890ebba9e\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_1.webp": {
-  "etag": "\"15872-6618890ec049e\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_2.webp": {
-  "etag": "\"1c6de-6618890ec65f9\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_3.webp": {
-  "etag": "\"263e8-6618890ecbc5f\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_4.webp": {
-  "etag": "\"1fc20-6618890ed25d8\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_5.webp": {
-  "etag": "\"26a46-6618890ed8b2b\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_6.webp": {
-  "etag": "\"1ef32-6618890ee0be0\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/audi-s5-s5-coupe-30-tfsi-quattro-tiptronic/image_7.webp": {
-  "etag": "\"1c7c8-6618890ee5e51\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:15 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_0.webp": {
-  "etag": "\"18f4a-6618891182c91\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:17 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_1.webp": {
-  "etag": "\"16814-6618891187a70\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_2.webp": {
-  "etag": "\"19b78-661889118d08c\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_3.webp": {
-  "etag": "\"1b424-661889119231e\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_4.webp": {
-  "etag": "\"17c02-661889119a70c\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_5.webp": {
-  "etag": "\"16674-66188911a1526\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_6.webp": {
-  "etag": "\"16698-66188911aad46\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/smart-fortwo-smart-fortwo-cabrio-eq-prime/image_7.webp": {
-  "etag": "\"1bd64-6618891240785\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:18 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_0.webp": {
-  "etag": "\"13818-661889132012a\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_1.webp": {
-  "etag": "\"f27e-6618891325710\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_2.webp": {
-  "etag": "\"13e94-6618891329e36\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_3.webp": {
-  "etag": "\"13d3e-661889132eb6c\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_4.webp": {
-  "etag": "\"eb16-661889133399d\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_5.webp": {
-  "etag": "\"c796-6618891338070\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_6.webp": {
-  "etag": "\"11d68-661889133d1f5\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-active-polo-10/image_7.webp": {
-  "etag": "\"1499a-661889134203e\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:19 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_0.webp": {
-  "etag": "\"1847e-6618891406879\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_1.webp": {
-  "etag": "\"1f244-661889140c237\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_2.webp": {
-  "etag": "\"1f8e8-6618891413faf\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_3.webp": {
-  "etag": "\"1b3aa-661889141a138\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_4.webp": {
-  "etag": "\"18eac-661889141fafb\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_5.webp": {
-  "etag": "\"1072c-66188914250aa\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_6.webp": {
-  "etag": "\"1e7de-661889142af16\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-t5-multivan-multivan-dpf-comfortline/image_7.webp": {
-  "etag": "\"1fc6e-6618891431fb1\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:20 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_0.webp": {
-  "etag": "\"16c6a-661889152549a\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:21 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_1.webp": {
-  "etag": "\"135ea-661889152c168\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:21 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_2.webp": {
-  "etag": "\"18496-6618891531813\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:21 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_3.webp": {
-  "etag": "\"17b34-66188915a8a1a\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:22 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_4.webp": {
-  "etag": "\"14a3a-66188915afb46\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:22 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_5.webp": {
-  "etag": "\"1889e-66188915b4d3f\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:22 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_6.webp": {
-  "etag": "\"13d2c-66188915ba6af\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:22 GMT"
- },
- "https://ruracars.de/assets/volkswagen-polo-polo-10-life/image_7.webp": {
-  "etag": "\"1b3ca-66188915bf8a0\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:22 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_0.webp": {
-  "etag": "\"16194-6618891707687\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:23 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_1.webp": {
-  "etag": "\"f35c-66188917637cf\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:24 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_2.webp": {
-  "etag": "\"1b176-66188917dd4c1\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:24 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_3.webp": {
-  "etag": "\"1d1ce-661889185a820\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:25 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_4.webp": {
-  "etag": "\"f08a-66188918771b7\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:25 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_5.webp": {
-  "etag": "\"15828-661889189af12\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:25 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_6.webp": {
-  "etag": "\"1fb68-6618891910a47\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:25 GMT"
- },
- "https://ruracars.de/assets/audi-a6-a6-avant-50-tfsi-e-quattro-s-tronic-sport/image_7.webp": {
-  "etag": "\"1c7ec-661889199e38f\"",
-  "lastModified": "Tue, 01 Dec 2026 01:37:26 GMT"
  },
  "https://ruracars.de/assets/volkswagen-caddy-caddy-15-tsi-bmt-5-si-dark-label/image_0.webp": {
   "etag": "\"1451e-66095e99128a3\"",
